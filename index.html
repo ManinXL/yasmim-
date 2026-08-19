@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Yasmim, irei casar contigo🤍 </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tela de Login -->
+    <div id="login-container">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Usuário">
+        <input type="password" id="password" placeholder="Senha">
+        <button onclick="login()">Entrar</button>
+        <p id="login-error"></p>
+    </div>
+
+    <!-- Conteúdo Principal (só aparece após login) -->
+    <div id="main-content" style="display:none;">
+        <header>
+            <h1>🤍 Para uma Princesa 🤍</h1>
+        </header>
+
+        <section id="mensagem">
+            <h2> Minha Gnominha 🫶🏼</h2>
+            <p>
+                Minha Pequena, você é a razão do meu sorriso todos os dias. 
+                Esse site é apenas uma pequena forma de mostrar o quanto você é especial para mim. 
+                Eu Te amo infinitamente 🤍
+            </p>
+        </section>
+
+        <section id="galeria">
+            <h2> Uma Divinidade </h2>
+            <div class="fotos">
+                <img src="Yasmim.jpg.jpeg" alt="Foto 1">
+                <img src="mbm.jpeg" alt="Foto 2">
+                <img src="Yas.jpeg" alt="Foto 3">
+                <img src="Yms.jpeg" alt="Foto 4">
+            </div>
+        </section>
+
+        <section id="musica">
+            <h2>🎵 Musica</h2>
+            <audio id="audio" src="music.mp3.mp3"></audio>
+            <button id="music-btn" onclick="toggleMusic()">▶ Play / ⏸ Pause</button>
+        </section>
+
+        <!-- Botão para abrir a carta -->
+        <section id="abrir-carta">
+            <button id="open-carta" onclick="toggleCarta()">💌 Abrir Lembrete</button>
+        </section>
+
+        <!-- Carta escondida -->
+        <section id="carta-section" style="display:none;">
+            <h2>💌 Um Lembrete pra você</h2>
+            <div class="carta">
+                <p>
+                    Minha Princesa<br><br>
+                    Eu só queria te lembrar de uma coisinha... Você é incrível, mesmo quando não consegue enxergar isso em você.
+Não deixa as coisas que já passaram fazer você esquecer da menina maravilhosa que você é. E quando sua cabeça estiver cheia, lembra que você não precisa passar por tudo sozinha, eu tô aqui com você, tá bom? Eu te amoo 🤍
+                </p>
+            </div>
+            <button id="close-carta" onclick="toggleCarta()">Fechar Lembrete</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
